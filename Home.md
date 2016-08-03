@@ -53,6 +53,18 @@ void loop() {
 }
 ```
 
+## Specification
+
+- Max current 100A (limited by the INA169 and the 0.5 Ohm current shunt)
+- Max voltage 30V (limited by the MP1593DN step-down voltage regulator)
+
+
+## BOM
+
+- EUR 7.00 - APM power module
+- EUR 9.00 - HM-10 BLE module
+
+
 ## Existing Solutions
 
 - [Speedict](http://www.speedict.com/index.jsp)
