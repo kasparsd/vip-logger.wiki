@@ -2,7 +2,7 @@
 
 The purpose of version 1 is to determine the market demand for such a product and therefore uses mostly existing electronic components and modules to reduce the time-to-market.
 
-## Components and Parts
+## Parts
 
 - We use [APM (ArduPilot) power module](http://ardupilot.org/copter/docs/common-powermodule-landingpage.html) (or one of its clones) which provide voltage and current output as analog signal (0-5V) in addition to stable 5V/3A supply voltage. Uses a MP1593DN step-down power regulator which supports up to 28V (30V max) input voltage (7S is 29.4V fully charged).
 
