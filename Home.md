@@ -4,7 +4,7 @@ The purpose of version 1 is to determine the market demand for such a product an
 
 ## Components and Parts
 
-- We use [APM (ArduPilot) power module](http://ardupilot.org/copter/docs/common-powermodule-landingpage.html) (or one of its clones) which provide voltage and current output as analog signal (0-5V) in addition to stable 5V/3A supply voltage.
+- We use [APM (ArduPilot) power module](http://ardupilot.org/copter/docs/common-powermodule-landingpage.html) (or one of its clones) which provide voltage and current output as analog signal (0-5V) in addition to stable 5V/3A supply voltage. Uses a MP1593DN step-down power regulator which supports up to 28V (30V max) input voltage (7S is 29.4V fully charged).
 
 - We use [HM-10 CC2541](https://github.com/nickswalker/ble-dev-kit/wiki/HM-10-Pinout) Bluetooth LE transceiver with UART input to send the voltage and current readings to the application running on the phone which is logging the data. The CC2541 microcontroller is capable of doing all the ADC but we prefer to use tools that are available, popular and cheap (Atmel, USBAsp, Avrdude).
 
