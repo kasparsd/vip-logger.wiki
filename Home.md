@@ -55,7 +55,7 @@ void loop() {
 
 ## Specification
 
-- Max current 100A (limited by the INA169 and the 0.5 Ohm current shunt)
+- Max current 100A (limited by the INA169 and the 0.0005 ohm current shunt)
 - Max voltage 30V (limited by the MP1593DN step-down voltage regulator)
 
 
@@ -69,3 +69,7 @@ void loop() {
 
 - [Speedict](http://www.speedict.com/index.jsp)
 - [Cycle Analyst](http://www.ebikes.ca/product-info/cycle-analyst-3.html)
+
+## Links
+
+- [APM power module review](https://dronespersonalizados.blogspot.com/2015/03/ardupilot-mega-apm-power-module-pm-10.html)
