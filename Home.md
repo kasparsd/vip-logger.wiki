@@ -5,7 +5,7 @@ The project started with [an idea to use the existing APM power module](https://
 
 ## Existing Solutions
 
-- [Speedict](http://www.speedict.com/index.jsp)
+- [Speedict](https://www.speedict.com/)
 - [Cycle Analyst](http://www.ebikes.ca/product-info/cycle-analyst-3.html)
 
 ## Links
